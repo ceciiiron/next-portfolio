@@ -30,6 +30,7 @@ const Globe = () => {
 			mapSamples: 32000,
 			mapBrightness: 4,
 			baseColor: [0.3, 0.3, 0.3],
+			offset: [0, 0.5],
 			markerColor: [0.1, 0.8, 1],
 			glowColor: [1, 1, 1],
 			markers: [{ location: [13.1129, 123.7629], size: 0.06 }],
@@ -47,7 +48,7 @@ const Globe = () => {
 		};
 	}, []);
 
-	return <canvas ref={canvasRef} style={{ width: "500px", height: "500px", scale: 1 }} />;
+	return <canvas ref={canvasRef} style={{ width: "500px", height: "500px", scale: 1 }} className="absolute transform -translate-x-1/2" />;
 };
 
 // import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
@@ -329,9 +330,9 @@ export default function Home() {
 					<div className="relative">
 						<p className=" text-gray-500 mb-4">🇵🇭 PH (GMT+8)</p>
 
-						<div className="absolute ">
-							<Globe />
-						</div>
+						{/* <div className="absolute "> */}
+						<Globe />
+						{/* </div> */}
 					</div>
 
 					{/* 6 */}
